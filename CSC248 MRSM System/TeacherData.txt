@@ -1,0 +1,27 @@
+10001;Muin;0103942579;MRSM Kepala Batas;Teacher;Chemistry
+10002;nik bin jalani;013314321;MRSM Kepala Batas;Teacher;Biology
+10002;nik bin jalani;013314321;MRSM Kepala Batas;Teacher;Biology
+10002;nik bin jalani;013314321;MRSM Kepala Batas;Teacher;Biology
+10024;Nisa binti Amer;01827827287;MRSM Balik Pulau;Teacher;Science
+10023;Isma binti Imran;019282928202;MRSM Kepala Batas;Teacher;English
+10022;Daus bin Naim;0189272827827;MRSM Balik Pulau;Intern;Science
+10021;Ahmad bin Daud;01982737378;MRSM Kepala Batas;Teacher;Physics
+10020;Adi bin Azlan;01683638738;MRSM Transkrian;Intern;Physics
+10019;Izzah binti Ahzad;017826726877;MRSM Transkrian;Teacher;Chemistry
+10018;Aina binti nilam;01928293789;MRSM Balik Pulau;Teacher;Biology
+10017;Azam bin Ahmad;0127833787;MRSM Kepala Batas;Intern;Chinese
+10016;Kumaran al Normandi;01896738737;MRSM Balik Pulau;Teacher;English
+10015;Elias bin Azim;01789762827;MRSM Kepala Batas;Intern;English
+10014;Syazwan binti Alias;01288727728;MRSM Transkrian;Intern;Computer
+10013;Nilah binti Aswad;0187282797;MRSM Transkrian;Teacher;English
+10012;Syarif bin Ahmad;0167286737;MRSM Kepala Batas;Teacher;Bahasa Melayu
+10011;Wan bin Azir;012367689;MRSM Kepala Batas;Headmaster;Biology
+10010;Zain bin Adam;01762868789;MRSM Balik Pulau;Teacher;Chemistry
+10009;Syaidah binti Anwar;0167854389;MRSM Balik Pulau;Headmaster;Physics
+10008;Nurin binti Arshad;0189078373;MRSM Transkrian;Intern;Bahasa Melayu
+10007;Anissa binti Syazwan;0123478998;MRSM Kepala Batas;Teacher;English
+10006;Johnatan Lim;015678283;MRSM Balik Pulau;Teacher;Chinese
+10005;Abu bin Ali;0106081010;MRSM Transkrian;Headmaster;Bahasa Melayu
+10004;Azam bin Aman;0167897289;MRSM Transkrian;Intern;Computer
+10003;Nina binti Mansor;012345678;MRSM Kepala Batas;Teacher;Biology
+10001;Muin;0103942579;MRSM Kepala Batas;Teacher;Chemistry

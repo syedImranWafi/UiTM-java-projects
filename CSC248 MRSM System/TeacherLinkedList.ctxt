@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=TeacherLinkedList
+comment1.params=
+comment1.target=TeacherLinkedList()
+comment2.params=t
+comment2.target=void\ insert(Teacher)
+comment3.params=teacherID
+comment3.target=boolean\ remove(java.lang.String)
+comment4.params=teacherID
+comment4.target=Teacher\ search(java.lang.String)
+comment5.params=
+comment5.target=void\ traverse()
+numComments=6
